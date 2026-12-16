@@ -7,7 +7,7 @@ using System;
     }
        static void Main() {
             
-         Console.WriteLine("Калькулятор");
+         Console.WriteLine("Калькулятор v2.0-GITHUB")
          Console.WriteLine("Разность: " + Subtract(30,12));
        }
    }
